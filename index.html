@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Linking CSS  -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Fpr Icon Import  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <title class="title">ShopZone By Younas </title> 
+
+</head>
+
+<body>
+    <!-- Create By Younas -->
+    <!-- It's My First Website  -->
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>ShopZone</h2>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search Producrs...">
+                <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html"> Home</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+                
+                <li title="Go To Wishlist"><a   href="wishlist.html"><i class="fa-solid fa-heart"></i><span id="wishlistCount">0</span></a></li>
+
+                <li title="Go To Cart"><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> <span id="cartCount">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+     <section class="hero">
+
+        <div class="hero-text">
+            <h1 id="hero-h1">Doscover Amazing Products</h1>
+            <p>Buy Fashion, Shoes, Watching, Bags and Accessories at Best Price</p>
+            <button class="shop-btn" type="button">Shop Now</button>
+        </div>
+
+        <div class="hero-image">
+            <img src="hero-Banner.jpg" alt="">
+        </div>
+
+     </section>
+
+     <!-- Categories -->
+      <section class="categories">
+        <h2>Shop By Category</h2>
+
+        <div class="category-container">
+            <div class="category-card">
+                <img src="shoes.png" alt="Shoes">
+                <h3>Shoes</h3>
+            </div>
+            
+            <div class="category-card">
+                <img src="watch.png" alt="Watches">
+                <h3>Watches</h3>
+            </div>
+            <div class="category-card">
+                <img src="bag.png" alt="Bags">
+                <h3>Bags</h3>
+            </div>
+            <div class="category-card">
+                <img src="t-shirt.png" alt="T-Shirts">
+                <h3>T-Shirts</h3>
+            </div>
+
+        </div>
+      </section>
+
+
+       <!-- Featured Products -->
+        <section class="products">
+            <h2>Featured Products</h2>
+            <div class="product-container">
+              
+            </div>
+        </section>
+
+
+        <!-- Newsletter -->
+
+        <section class="newsletter">
+            <h2>Subscirbe To Our Newsletter</h2>
+            <p>Get the letest offers and discounts directly in your inbox.</p>
+
+            <form class="newsletter-box" id="subscribeForm">
+                <input id="newsletter-email" type="email" placeholder="Enter Your Email" required>
+                <button type="submit" class ="subscribe-btn">Subscribe</button>
+            </form>
+        </section>
+
+        <!-- Footer -->
+
+        <footer>
+            <div class="footer-container">
+                <div class="footer-box">
+                    <h1>ShopZone</h1>
+                    <p>Your trusted online shopping store for fashion, elctronics, shoes, bags and accessories.</p>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a target="_blank" href="index.html">Home</a></li>
+                        <li><a target="_blank" href="products.html">Products</a></li>
+                        <li><a target="_blank" href="wishlist.html">Wishlist</a></li>
+                        <li><a target="_blank" href="cart.html">Cart</a></li>
+                        <li><a target="_blank" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Customer Care</h3>
+
+                    <ul>
+                        <li><a target="_blank" href="#">Help Center</a></li>
+                        <li><a target="_blank" href="#">Privacy Policy</a></li>
+                        <li><a target="_blank" href="#">Term & Conditions</a></li>
+                        <li><a target="_blank" href="#">Return Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-box">
+                    <h3>Follow Us</h3>
+
+                    <div class="social-icons">
+                        <a target="_blank" href="https://facebook.com"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a target="_blank" href="https://instagram.com"><i class="fa-brands fa-instagram"></i></a>
+                        <a target="_blank" href="https://twitter.com"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a target="_blank" href="https://youtube.com"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr>
+
+            <p class="copyright">&copy; 2026 ShopeZone. All Rights Reserved.</p>
+        </footer>
+
+    <script src="script.js"></script>
+    <script src="wishlist.js"></script>
+</body>
+
+</html>

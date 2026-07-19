@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="wishlist.css">
+    <link rel="stylesheet" href="cart.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <title>Shopping Cart</title>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>ShopZone</h2>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search Producrs...">
+                <button id="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="products.html">Products</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+                <li title="Go To Wishlist"><a href="wishlist.html"><i class="fa-solid fa-heart"></i><span
+                            id="wishlistCount">0</span></a></li>
+
+                <li title="Go To Cart"><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i> <span
+                            id="cartCount">0</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Title -->
+    <section class="cart-header">
+        <h1>My Shopping Cart 🛒</h1>
+        <p>Your selected products will appear here.</p>
+    </section>
+
+    <!-- Wishlist Products -->
+    <section class="cart-products">
+        <div class="cart-container">
+
+        </div>
+
+        <div class="cart-total">
+            <h2>Total: $<span id="totalPrice">0</span></h2>
+        </div>
+
+        <footer>
+            <p class="copyright">
+                &copy; 2026 ShopZone | All Rights Reserved
+            </p>
+        </footer>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
