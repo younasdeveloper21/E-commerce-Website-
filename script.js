@@ -279,7 +279,7 @@ let totalPrice = cart.forEach(product => {total += product.price;});
 if (totalPrice){
     document.querySelector("#totalPrice").textContent = total;
 }
-
+updateCartCount();
 
 // ====================================
 // ============== Contact =============
