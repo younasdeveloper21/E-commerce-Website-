@@ -144,6 +144,8 @@ function removeWishlist(id){
         localStorage.setItem("wishlist" , JSON.stringify(wishlist));
         
         displayWishlist();
+        
+wishlistCounter();
 }
 
 
@@ -160,8 +162,8 @@ wishlistButtons.forEach((button,index) => {
             // wishlistCount+=1;
             localStorage.setItem("wishlist" ,JSON.stringify(wishlist));
             console.log(localStorage.getItem("wishlist"));
-wishlistCounter();
             alert("Do you want to add  in wishlist")
+wishlistCounter();
         }else{
             alert("Already Added ❤️ \nclick ok to go back")
         }
@@ -247,6 +249,7 @@ cartButtons.forEach((button,index) =>{
             localStorage.setItem("cart" , JSON.stringify(cart));
 
             alert ("Do You want to add in Cart");
+updateCartCount();
         }else{
             alert("Already Added to Cart");
         }
